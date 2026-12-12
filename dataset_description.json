@@ -1,0 +1,8 @@
+{
+  "Name": "gin:hiobeen/mouse_eeg_chronicsleeprestriction_kim_et_al",
+  "BIDSVersion": "1.8.0",
+  "License": "mit",
+  "Authors": [
+    "Unknown"
+  ]
+}

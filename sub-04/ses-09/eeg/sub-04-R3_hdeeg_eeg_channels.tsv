@@ -1,0 +1,37 @@
+name	type	units	sampling_frequency	status	status_description
+Ch01-FP1		uV	500	good	okay	
+Ch02-FP2		uV	500	good	okay	
+Ch03-AF3		uV	500	good	okay	
+Ch04-AF4		uV	500	good	okay	
+Ch05-AF7		uV	500	good	okay	
+Ch06-AF8		uV	500	good	okay	
+Ch07-F1		uV	500	good	okay	
+Ch08-F2		uV	500	good	okay	
+Ch09-F5		uV	500	good	okay	
+Ch10-F6		uV	500	good	okay	
+Ch11-FC1		uV	500	good	okay	
+Ch12-FC2		uV	500	good	okay	
+Ch13-FC5		uV	500	good	okay	
+Ch14-FC6		uV	500	good	okay	
+Ch15-C1		uV	500	good	okay	
+Ch16-C2		uV	500	good	okay	
+Ch17-C3		uV	500	good	okay	
+Ch18-C4		uV	500	good	okay	
+Ch19-C5		uV	500	good	okay	
+Ch20-C6		uV	500	good	okay	
+Ch21-CP1		uV	500	good	okay	
+Ch22-CP2		uV	500	good	okay	
+Ch23-CP3		uV	500	good	okay	
+Ch24-CP4		uV	500	good	okay	
+Ch25-CP5		uV	500	good	okay	
+Ch26-CP6		uV	500	good	okay	
+Ch27-P1		uV	500	good	okay	
+Ch28-P2		uV	500	good	okay	
+Ch29-P3		uV	500	bad	bad contact	
+Ch30-P4		uV	500	good	okay	
+Ch31-P5		uV	500	good	okay	
+Ch32-P6		uV	500	good	okay	
+Ch33-PO3		uV	500	bad	bad contact	
+Ch34-PO4		uV	500	good	okay	
+Ch35-PO7		uV	500	bad	bad contact	
+Ch36-PO8		uV	500	bad	bad contact	
