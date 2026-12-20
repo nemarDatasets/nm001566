@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Han, Hio-Been": {
+      "orcid": "0000-0001-5669-4054"
+    },
+    "Kim, Bowon": {},
+    "Kim, Youngsoo": {},
+    "Jeong, Yong": {
+      "orcid": "0000-0002-5907-3787"
+    },
+    "Choi, Jee Hyun": {
+      "orcid": "0000-0003-1901-6144"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-022-01354-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001566",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001566",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "560 MB (76 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".csv",
+    ".fdt",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Continuous nine-day EEG recordings and intermittent 2-hour high-density EEG recordings from nine mice undergoing chronic sleep restriction. The protocol spans baseline, five sleep-restriction days, and recovery days. Recordings include two-channel screw EEG with accelerometer data and 36-channel high-density EEG, organized in BIDS with EEGLAB files.",
+  "methods_description": "Nine male C57BL/6 and 129S4/SvJae hybrid mice, 12 weeks old at surgery, were recorded across nine days. Sleep restriction lasted 18 hours per day for five consecutive days. Continuous 24-hour screw EEG (frontal and parietal) with accelerometer was sampled at 500 Hz. Intermittent 2-hour recordings used 36-channel high-density EEG.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "Sleep Deprivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
+    },
+    {
+      "term": "chronic sleep restriction"
+    },
+    {
+      "term": "mouse"
+    },
+    {
+      "term": "sleep recovery"
+    }
+  ],
+  "source_hash": "7a3c7dc7c93af23421eaf8676252b2970e021357737afb3cd2a25962b9257bb7"
+}
