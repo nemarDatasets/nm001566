@@ -1,8 +1,26 @@
 {
-  "Name": "gin:hiobeen/mouse_eeg_chronicsleeprestriction_kim_et_al",
+  "Name": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
   "BIDSVersion": "1.8.0",
-  "License": "mit",
+  "License": "CC-BY-4.0",
+  "DatasetType": "raw",
   "Authors": [
-    "Unknown"
-  ]
+    "Han, Hio-Been",
+    "Kim, Bowon",
+    "Kim, Youngsoo",
+    "Jeong, Yong",
+    "Choi, Jee Hyun"
+  ],
+  "EthicsApprovals": [
+    "All animal experimental procedures were approved by the Institutional Animal Care and Use Committee at Korea Institute of Science and Technology (AP-2014L7002)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al",
+      "Version": "2.0.4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-022-01354-x"
+  ],
+  "Version": "1.0.1"
 }

@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "Unique mouse identifier."
+  },
+  "species": {
+    "Description": "Species of the experimental animal.",
+    "Levels": {
+      "Mus musculus": "House mouse"
+    }
+  },
+  "sex": {
+    "Description": "Biological sex.",
+    "Levels": {
+      "M": "Male"
+    }
+  },
+  "strain": {
+    "Description": "Mouse strain background reported in the source paper."
+  },
+  "age_weeks": {
+    "Description": "Age at surgery, in weeks."
+  }
+}
