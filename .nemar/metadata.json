@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
-  "description": "Raw BIDS dataset of EEG recordings from nine male hybrid mice (C57BL/6 and 129S4/SvJae) tracked across nine consecutive days of baseline, chronic sleep restriction, and recovery. It includes continuous 24-hour two-channel screw EEG with accelerometer recordings and intermittent 2-hour 36-channel high-density EEG recordings. The data support research into the neural effects of chronic sleep restriction and recovery.",
-  "methods_description": "Mice were implanted with EEG screw electrodes and high-density EEG arrays at 12 weeks of age. Recordings were sampled at 500 Hz across a baseline day, five sleep-restriction days (18 hours of restriction per day), and three recovery days. Continuous 24-hour screw EEG and accelerometer data were collected, along with 2-hour high-density EEG sessions.",
+  "description": "This derivative BIDS dataset contains continuous EEG recordings from nine male C57BL/6 x 129S4/SvJae hybrid mice across nine experimental days: baseline, five days of chronic sleep restriction (18 hours per day), and recovery days. It includes 24-hour screw-electrode EEG with accelerometer recordings and intermittent 2-hour 36-channel high-density EEG recordings, down-sampled to 500 Hz. The data support study of the neural effects of chronic sleep restriction and recovery in mice.",
+  "methods_description": "Screw EEG (two channels plus accelerometer and trigger) was recorded continuously for 24 hours per day over nine days. High-density 36-channel EEG was acquired at 1 kHz for 2 hours per session and down-sampled to 500 Hz. Animals were 12 weeks old at surgery, and sleep restriction lasted 18 hours on five consecutive days with food and water freely available.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Han, Hio-Been": {
       "orcid": "0000-0001-5669-4054"
@@ -35,12 +35,12 @@
       "term": "chronic sleep restriction"
     },
     {
-      "term": "mouse"
+      "term": "Mice",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D051379"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep recovery"
     }
   ],
   "related_identifiers": [
@@ -69,7 +69,6 @@
     "560 MB (76 files)"
   ],
   "formats": [
-    ".DS_Store",
     ".csv",
     ".fdt",
     ".json",
@@ -77,5 +76,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "46c73f3d777cac4423448dd77fe071f8ca2f86a36d74761696b3fc06ac4d8fa7"
+  "source_hash": "21e43b77bcb1280ce70aadd947425feae34193e8147b0dcfa1f3613bab62d88b"
 }
