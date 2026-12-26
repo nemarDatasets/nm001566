@@ -1,0 +1,11 @@
+{
+  "sample": {
+    "Description": "Sample index supplied in the GIN event table."
+  },
+  "type": {
+    "Description": "Source sleep stage label (WAKE, NREM or REM)."
+  },
+  "value": {
+    "Description": "Marker value from the source event table."
+  }
+}

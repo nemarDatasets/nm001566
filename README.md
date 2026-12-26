@@ -1,53 +1,35 @@
-# Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice
+# Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice
 
-This derivative BIDS dataset (the HD-EEG recordings were down-sampled from 1 kHz to 500 Hz after recording) contains EEG recordings from nine male mice (*Mus musculus*) of C57BL/6 and 129S4/SvJae hybrid varieties. The animals were 12 weeks old at surgery. The study recorded sleep and sleep restriction across nine experimental days, including baseline, five chronic sleep-restriction days, and recovery days. The source paper reports 18 hours of sleep restriction on five consecutive days, with freely available food and water.
-
-## Recordings
-
-There are 156 EEGLAB recordings (`.set` with associated `.fdt`) from subjects `sub-01` through `sub-09` and sessions `ses-01` through `ses-09`. The screw EEG was digitized at 500 Hz during acquisition. The HD-EEG was acquired at 1 kHz and down-sampled to 500 Hz after recording, as stated in the source paper. The deposited sampling rate of every recording is 500 Hz, as reported by its JSON sidecar and channel TSV.
-
-- 81 screw recordings: four stored channels per recording — two EEG channels (`Frontal_Screw`, `Parietal_Screw`), one accelerometer channel (`ACC`), and one trigger/event channel (`event`). The JSON sidecars classify these as 2 EEG, 1 EMG/accelerometer, and 1 miscellaneous channel. These are the continuous 24-hour recordings.
-- 75 high-density EEG recordings: 36 EEG channels per recording (`Ch01`–`Ch36`). These are intermittent 2-hour recordings. No HD-EEG recording is present for `ses-08` for `sub-01`–`sub-04`, `sub-06`, or `sub-07`, matching the source dataset's missing second recovery-day HD-EEG data.
-
-All recordings have matching JSON sidecars, channel TSVs, and event TSVs. HD-EEG event TSVs are empty placeholders; screw event TSVs contain the source event annotations where present. Channels flagged as bad in the source data are kept in the recordings and marked `bad` in the channel TSVs (546 channel rows across the dataset).
-
-## Session mapping
-
-The nine sessions correspond to the source recording days as follows: `ses-01` baseline (`BL`), `ses-02` first sleep-restriction day (`SR1`), `ses-03` second sleep-restriction day (`SR2`), `ses-04` third sleep-restriction day (`SR3`), `ses-05` fourth sleep-restriction day (`SR4`), `ses-06` fifth sleep-restriction day (`SR5`), `ses-07` first recovery day (`R1`), `ses-08` second recovery day (`R2`), and `ses-09` third recovery day (`R3`).
+This derivative contains 156 EEGLAB recordings from nine male mice during baseline, chronic sleep restriction and recovery. The source authors downsampled high-density EEG from 1 kHz to 500 Hz. Screw EEG was acquired at 500 Hz. Both streams are stored at 500 Hz and overlap in time.
 
 ## Source
 
-Source dataset: GIN repository `hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al`, version 2.0.4, <https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al>. Associated paper DOI: [10.1038/s41597-022-01354-x](https://doi.org/10.1038/s41597-022-01354-x).
+Han, Hio-Been, Kim, Bowon, Kim, Youngsoo, and Choi, Jee Hyun. [Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice](https://doi.org/10.12751/g-node.mvi0dp). DataCite registers the dataset as version 2.0. The [GIN repository](https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al) identifies the source snapshot as 2.0.4 in its README.
 
-## Provenance, ethics, and license
+The [data descriptor by Han et al. (2022)](https://doi.org/10.1038/s41597-022-01354-x) describes the acquisition, animal care and sleep scoring. The nine mice were 12 weeks old at surgery. Sleep restriction lasted 18 hours per day for five consecutive days.
 
-The upstream source is the GIN repository [Mouse_EEG_ChronicSleepRestriction_Kim_et_al](https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al), version 2.0.4. The associated publication is Han, Hio-Been; Kim, Bowon; Kim, Youngsoo; Jeong, Yong; and Choi, Jee Hyun, “Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice,” *Scientific Data* 9, 225 (2022), [doi:10.1038/s41597-022-01354-x](https://doi.org/10.1038/s41597-022-01354-x). All animal experimental procedures were approved by the Institutional Animal Care and Use Committee at Korea Institute of Science and Technology (AP-2014L7002).
+## Scope and labels
 
-The dataset is distributed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) license.
+The conversion includes all 81 screw and 75 high-density recording pairs in the deposited tree, their channel and event tables, and the source montage table (`montage.csv`). The upstream tutorial notebook and figures are excluded. The BIDS filenames pair each `.set` header with its same-stem `.fdt` signal file. The original headers retain their source filenames. Use a reader that resolves a renamed pair by matching stems, such as MNE-Python.
 
-## Directory layout
+| Sessions | Task labels | Condition |
+| --- | --- | --- |
+| 01 | BL | Baseline |
+| 02–06 | SR1–SR5 | Successive sleep restriction days |
+| 07–09 | R1–R3 | Successive recovery days |
 
-```text
-dataset_description.json
-participants.tsv
-participants.json
-README.md
-CHANGES
-LICENSE
-.bidsignore
-montage.csv
-sub-01/ ... sub-09/
-  ses-01/ ... ses-09/
-    eeg/
-      *.set
-      *.fdt
-      *_<task>.json          (e.g. sub-01-BL_screw.json)
-      *_<task>_eeg_channels.tsv
-      *_<task>_eeg_events.tsv
-```
+* `acq-screw` covers approximately 24 hours per day. All files contain frontal and parietal EEG (µV) and one accelerometer channel (G). The reference electrode was on the interparietal bone. Only 51 files also contain a fourth trigger channel. The other 30 have three channels. The channel tables follow the EEGLAB header counts. The accelerometer is classified as miscellaneous.
+* `acq-hdeeg` covers approximately two hours per session with 36 EEG channels (µV). The paper describes the second recovery day as missing. The deposited tree has three HD recordings for that day and nine for each other day. Across both acquisitions, the channel tables flag 546 channel rows as bad. The authors describe zero padding of bad signals.
+* The source event tables contain sleep labels in 52 screw sessions and only column headings in the other 29 and in all HD sessions. The original onset, duration, sample and stage fields are preserved. The rows describe 10-second stages but consecutive onsets can be one second apart. Check timing against the source before aligning stages to signals.
 
-`montage.csv` is a source montage table retained at the dataset root and excluded from BIDS validation by `.bidsignore`. No code directory is present in this checkout.
+## Quality control
+
+The NeuralReport in `derivatives/neuralreport/` covers the baseline screw and high-density recordings of one mouse (two filesets, 26 recording-hours). It is a sample of the two acquisition types. Its results apply only to those recordings.
+
+## Animal ethics
+
+The data descriptor states, “All animal experimental procedures were approved by the Institutional Animal Care and Use Committee at Korea Institute of Science and Technology (AP-2014L7002).”
 
 ## License
 
-Upstream GIN license file: https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al/raw/master/LICENSE
+The [GIN license](https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al/raw/master/LICENSE) is Creative Commons Attribution 4.0 International (CC-BY-4.0). See LICENSE for the terms.

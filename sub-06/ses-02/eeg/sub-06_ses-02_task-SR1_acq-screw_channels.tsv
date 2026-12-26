@@ -1,0 +1,5 @@
+name	type	units	sampling_frequency	status	status_description
+Frontal_Screw	EEG	uV	500	bad	bad contact
+Parietal_Screw	EEG	uV	500	good	okay
+ACC	MISC	G	500	good	okay
+event	TRIG	n/a	500	good	okay

@@ -1,0 +1,37 @@
+name	type	units	sampling_frequency	status	status_description
+Ch01-FP1	EEG	uV	500	good	okay
+Ch02-FP2	EEG	uV	500	good	okay
+Ch03-AF3	EEG	uV	500	bad	bad contact
+Ch04-AF4	EEG	uV	500	good	okay
+Ch05-AF7	EEG	uV	500	bad	bad contact
+Ch06-AF8	EEG	uV	500	good	okay
+Ch07-F1	EEG	uV	500	bad	bad contact
+Ch08-F2	EEG	uV	500	good	okay
+Ch09-F5	EEG	uV	500	bad	bad contact
+Ch10-F6	EEG	uV	500	good	okay
+Ch11-FC1	EEG	uV	500	bad	bad contact
+Ch12-FC2	EEG	uV	500	good	okay
+Ch13-FC5	EEG	uV	500	bad	bad contact
+Ch14-FC6	EEG	uV	500	good	okay
+Ch15-C1	EEG	uV	500	bad	bad contact
+Ch16-C2	EEG	uV	500	good	okay
+Ch17-C3	EEG	uV	500	bad	bad contact
+Ch18-C4	EEG	uV	500	good	okay
+Ch19-C5	EEG	uV	500	bad	bad contact
+Ch20-C6	EEG	uV	500	good	okay
+Ch21-CP1	EEG	uV	500	good	okay
+Ch22-CP2	EEG	uV	500	good	okay
+Ch23-CP3	EEG	uV	500	good	okay
+Ch24-CP4	EEG	uV	500	good	okay
+Ch25-CP5	EEG	uV	500	bad	bad contact
+Ch26-CP6	EEG	uV	500	good	okay
+Ch27-P1	EEG	uV	500	good	okay
+Ch28-P2	EEG	uV	500	good	okay
+Ch29-P3	EEG	uV	500	bad	bad contact
+Ch30-P4	EEG	uV	500	good	okay
+Ch31-P5	EEG	uV	500	bad	bad contact
+Ch32-P6	EEG	uV	500	good	okay
+Ch33-PO3	EEG	uV	500	bad	bad contact
+Ch34-PO4	EEG	uV	500	good	okay
+Ch35-PO7	EEG	uV	500	good	okay
+Ch36-PO8	EEG	uV	500	good	okay
