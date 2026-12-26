@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
-  "description": "This derivative dataset provides 156 EEGLAB recordings from nine male mice across baseline, five days of chronic sleep restriction, and three recovery days. It combines screw EEG (about 24 hours per day) with two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. It is a BIDS conversion of the source deposit, with channel tables and sleep-stage event tables.",
-  "methods_description": "Screw recordings contain two EEG channels and an accelerometer. Of 81 recordings, 51 also include a trigger channel. High-density EEG was downsampled from 1 kHz to 500 Hz. Both acquisition types are stored at 500 Hz.",
+  "description": "A BIDS-formatted derivative of a mouse EEG dataset recorded under chronic sleep restriction. It contains 156 EEGLAB recordings from nine male mice, spanning baseline, five days of sleep restriction and three recovery days. Each session has screw EEG with an accelerometer channel, and some sessions also have 36-channel high-density EEG. All streams are stored at 500 Hz.",
+  "methods_description": "Screw EEG (frontal and parietal, plus accelerometer) was recorded for about 24 hours per day at 500 Hz. High-density EEG with 36 channels was recorded for about 2 hours per session at 1 kHz and downsampled to 500 Hz. Mice were 12 weeks old at surgery. Sleep restriction lasted 18 hours per day for five consecutive days.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,34 +24,18 @@
       "term": "high-density EEG"
     },
     {
-      "term": "mouse"
-    },
-    {
-      "term": "chronic sleep restriction"
-    },
-    {
-      "term": "sleep restriction"
-    },
-    {
       "term": "Sleep Deprivation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "sleep recovery"
+      "term": "chronic sleep restriction"
     },
     {
-      "term": "sleep"
+      "term": "mouse"
     },
     {
-      "term": "Mice",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D051379"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "recovery sleep"
     }
   ],
   "related_identifiers": [
@@ -93,5 +77,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "b85b6815481c8c576461b8e89ca74b3d330e5fbff64e54d3d06d3600ec867126"
+  "source_hash": "3d5210b0c9aa62239305f39d98fdc1a19b9daee0e1d92abfe01d5f75159c2647"
 }
