@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
+  "description": "Raw BIDS dataset of EEG recordings from nine male hybrid mice (C57BL/6 and 129S4/SvJae) tracked across nine consecutive days of baseline, chronic sleep restriction, and recovery. It includes continuous 24-hour two-channel screw EEG with accelerometer recordings and intermittent 2-hour 36-channel high-density EEG recordings. The data support research into the neural effects of chronic sleep restriction and recovery.",
+  "methods_description": "Mice were implanted with EEG screw electrodes and high-density EEG arrays at 12 weeks of age. Recordings were sampled at 500 Hz across a baseline day, five sleep-restriction days (18 hours of restriction per day), and three recovery days. Continuous 24-hour screw EEG and accelerometer data were collected, along with 2-hour high-density EEG sessions.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Han, Hio-Been": {
       "orcid": "0000-0001-5669-4054"
@@ -14,45 +19,6 @@
       "orcid": "0000-0003-1901-6144"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1038/s41597-022-01354-x",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001566",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001566",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "560 MB (76 files)"
-  ],
-  "formats": [
-    ".DS_Store",
-    ".csv",
-    ".fdt",
-    ".json",
-    ".md",
-    ".set",
-    ".tsv"
-  ],
-  "description": "Continuous nine-day EEG recordings and intermittent 2-hour high-density EEG recordings from nine mice undergoing chronic sleep restriction. The protocol spans baseline, five sleep-restriction days, and recovery days. Recordings include two-channel screw EEG with accelerometer data and 36-channel high-density EEG, organized in BIDS with EEGLAB files.",
-  "methods_description": "Nine male C57BL/6 and 129S4/SvJae hybrid mice, 12 weeks old at surgery, were recorded across nine days. Sleep restriction lasted 18 hours per day for five consecutive days. Continuous 24-hour screw EEG (frontal and parietal) with accelerometer was sampled at 500 Hz. Intermittent 2-hour recordings used 36-channel high-density EEG.",
   "keywords": [
     {
       "term": "EEG"
@@ -72,8 +38,44 @@
       "term": "mouse"
     },
     {
-      "term": "sleep recovery"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
-  "source_hash": "7a3c7dc7c93af23421eaf8676252b2970e021357737afb3cd2a25962b9257bb7"
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-022-01354-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001566",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001566",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "560 MB (76 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".csv",
+    ".fdt",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "source_hash": "46c73f3d777cac4423448dd77fe071f8ca2f86a36d74761696b3fc06ac4d8fa7"
 }
