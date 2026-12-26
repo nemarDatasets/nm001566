@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
-  "description": "This derivative BIDS dataset contains continuous EEG recordings from nine male C57BL/6 x 129S4/SvJae hybrid mice across nine experimental days: baseline, five days of chronic sleep restriction (18 hours per day), and recovery days. It includes 24-hour screw-electrode EEG with accelerometer recordings and intermittent 2-hour 36-channel high-density EEG recordings, down-sampled to 500 Hz. The data support study of the neural effects of chronic sleep restriction and recovery in mice.",
-  "methods_description": "Screw EEG (two channels plus accelerometer and trigger) was recorded continuously for 24 hours per day over nine days. High-density 36-channel EEG was acquired at 1 kHz for 2 hours per session and down-sampled to 500 Hz. Animals were 12 weeks old at surgery, and sleep restriction lasted 18 hours on five consecutive days with food and water freely available.",
+  "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
+  "description": "This derivative dataset provides 156 EEGLAB recordings from nine male mice across baseline, five days of chronic sleep restriction, and three recovery days. It combines screw EEG (about 24 hours per day) with two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. It is a BIDS conversion of the source deposit, with channel tables and sleep-stage event tables.",
+  "methods_description": "Mice were 12 weeks old at surgery. Sleep restriction lasted 18 hours per day for five consecutive days. Screw EEG (frontal and parietal channels plus an accelerometer) was acquired at 500 Hz with the reference on the interparietal bone. High-density EEG with 36 channels was acquired at 1 kHz and downsampled to 500 Hz by the source authors.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,12 +27,24 @@
       "term": "high-density EEG"
     },
     {
+      "term": "mouse"
+    },
+    {
+      "term": "chronic sleep restriction"
+    },
+    {
+      "term": "sleep restriction"
+    },
+    {
       "term": "Sleep Deprivation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "chronic sleep restriction"
+      "term": "sleep recovery"
+    },
+    {
+      "term": "sleep"
     },
     {
       "term": "Mice",
@@ -40,7 +52,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D051379"
     },
     {
-      "term": "sleep recovery"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -58,6 +72,11 @@
       "identifier": "https://nemar.org/dataset/nm001566",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.12751/g-node.mvi0dp",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,10 +90,11 @@
   "formats": [
     ".csv",
     ".fdt",
+    ".html",
     ".json",
     ".md",
     ".set",
     ".tsv"
   ],
-  "source_hash": "21e43b77bcb1280ce70aadd947425feae34193e8147b0dcfa1f3613bab62d88b"
+  "source_hash": "b85b6815481c8c576461b8e89ca74b3d330e5fbff64e54d3d06d3600ec867126"
 }
