@@ -1,1 +1,3 @@
-1.0.1	2026-12-20
+version	date	changes
+1.0.1	2026-12-20	Metadata and provenance cure
+1.0.2	2026-12-26	Marked as derivative (HD-EEG down-sampled from 1 kHz to 500 Hz after recording); manufacturer and model added to sidecars; screw EEG reference corrected to interparietal bone; README layout and sampling-rate statements corrected; macOS metadata files removed

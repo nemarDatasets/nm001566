@@ -2,7 +2,7 @@
   "Name": "Nine-day continuous recording of EEG and 2-hour of high-density EEG under chronic sleep restriction in mice",
   "BIDSVersion": "1.8.0",
   "License": "CC-BY-4.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Han, Hio-Been",
     "Kim, Bowon",
@@ -22,5 +22,11 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41597-022-01354-x"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2",
+  "GeneratedBy": [
+    {
+      "Name": "Manual",
+      "Description": "HD-EEG signals were down-sampled from 1 kHz (acquisition) to 500 Hz after recording by the source authors; EEGLAB/BIDS conversion by the source authors."
+    }
+  ]
 }
