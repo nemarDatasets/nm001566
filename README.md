@@ -43,3 +43,7 @@ sub-01/ ... sub-09/
 ```
 
 `montage.csv` is a source montage table retained at the dataset root and excluded from BIDS validation by `.bidsignore`. No code directory is present in this checkout.
+
+## License
+
+Upstream GIN license file: https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al/raw/master/LICENSE
