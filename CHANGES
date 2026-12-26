@@ -1,4 +1,4 @@
 version	date	changes
-1.0.1	2026-12-20	Metadata and provenance cure
-1.0.2	2026-12-26	Marked as derivative (HD-EEG down-sampled from 1 kHz to 500 Hz after recording); manufacturer and model added to sidecars; screw EEG reference corrected to interparietal bone; README layout and sampling-rate statements corrected; macOS metadata files removed
 1.0.3	2026-12-26	Aligned title and creators with G-Node DOI 10.12751/g-node.mvi0dp and documented GIN 2.0.4. Standardized BIDS filenames, corrected channel counts and accelerometer units, described the source event timing and added baseline NeuralReport results.
+1.0.2	2026-12-26	Marked as derivative (HD-EEG down-sampled from 1 kHz to 500 Hz after recording); manufacturer and model added to sidecars; screw EEG reference corrected to interparietal bone; README layout and sampling-rate statements corrected; macOS metadata files removed
+1.0.1	2026-12-20	Metadata and provenance cure

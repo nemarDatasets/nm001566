@@ -22,6 +22,27 @@ The conversion includes all 81 screw and 75 high-density recording pairs in the 
 * `acq-hdeeg` covers approximately two hours per session with 36 EEG channels (µV). The paper describes the second recovery day as missing. The deposited tree has three HD recordings for that day and nine for each other day. Across both acquisitions, the channel tables flag 546 channel rows as bad. The authors describe zero padding of bad signals.
 * The source event tables contain sleep labels in 52 screw sessions and only column headings in the other 29 and in all HD sessions. The original onset, duration, sample and stage fields are preserved. The rows describe 10-second stages but consecutive onsets can be one second apart. Check timing against the source before aligning stages to signals.
 
+## Directory layout
+
+Each mouse has nine session folders. Within each `sub-*/ses-*/eeg/` directory, the task and acquisition labels link each EEGLAB pair to its recording sidecar, channel table and event table.
+
+```text
+dataset_description.json
+participants.tsv
+participants.json
+events.json
+montage.csv
+sub-*/ses-*/eeg/
+    *_eeg.set
+    *_eeg.fdt
+    *_eeg.json
+    *_channels.tsv
+    *_events.tsv
+derivatives/neuralreport/
+    report.html
+    summary.json
+```
+
 ## Quality control
 
 The NeuralReport in `derivatives/neuralreport/` covers the baseline screw and high-density recordings of one mouse (two filesets, 26 recording-hours). It is a sample of the two acquisition types. Its results apply only to those recordings.

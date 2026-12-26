@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
   "description": "This derivative dataset provides 156 EEGLAB recordings from nine male mice across baseline, five days of chronic sleep restriction, and three recovery days. It combines screw EEG (about 24 hours per day) with two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. It is a BIDS conversion of the source deposit, with channel tables and sleep-stage event tables.",
-  "methods_description": "Mice were 12 weeks old at surgery. Sleep restriction lasted 18 hours per day for five consecutive days. Screw EEG (frontal and parietal channels plus an accelerometer) was acquired at 500 Hz with the reference on the interparietal bone. High-density EEG with 36 channels was acquired at 1 kHz and downsampled to 500 Hz by the source authors.",
+  "methods_description": "Screw recordings contain two EEG channels and an accelerometer. Of 81 recordings, 51 also include a trigger channel. High-density EEG was downsampled from 1 kHz to 500 Hz. Both acquisition types are stored at 500 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -12,9 +12,6 @@
     },
     "Kim, Bowon": {},
     "Kim, Youngsoo": {},
-    "Jeong, Yong": {
-      "orcid": "0000-0002-5907-3787"
-    },
     "Choi, Jee Hyun": {
       "orcid": "0000-0003-1901-6144"
     }
