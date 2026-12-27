@@ -46,7 +46,7 @@ derivatives/neuralreport/
 
 ## Quality control
 
-The NeuralReport in `derivatives/neuralreport/` covers the baseline screw and high-density recordings of one mouse (two filesets, 26 recording-hours). It is a sample of the two acquisition types. Its results apply only to those recordings.
+The NeuralReport in `derivatives/neuralreport/` covers the 18 baseline recordings from all nine mice. Each mouse contributes one screw and one high-density recording. The 234 recording-hours include overlapping streams. The other 138 recordings from sleep restriction and recovery were outside the QC sample. This report used the original baseline files and source event timing. Use the corrected BIDS tables for stage alignment.
 
 ## Animal ethics
 
