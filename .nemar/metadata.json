@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
-  "description": "A BIDS-formatted derivative of a mouse EEG dataset recorded during baseline, chronic sleep restriction, and recovery. It contains 156 EEGLAB recordings from nine male mice, pairing screw EEG with accelerometer data and 36-channel high-density EEG, both stored at 500 Hz. Sleep-stage event tables are aligned to ten-second epochs, supporting studies of sleep loss and recovery.",
-  "methods_description": "Nine male mice, 12 weeks old at surgery, underwent screw EEG recording for about 24 hours per day and about 2 hours of high-density EEG per session across baseline, five days of sleep restriction (18 hours per day), and three recovery days. High-density EEG was downsampled from 1 kHz to 500 Hz. Sleep stages were aligned to ten-second epochs.",
+  "description": "This BIDS derivative contains 156 EEGLAB recordings from nine male mice, covering baseline, five days of chronic sleep restriction and three days of recovery. It includes continuous screw EEG with accelerometer data and two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. Sleep stage event tables are realigned to ten-second epochs, and a quality-control report covers the baseline recordings.",
+  "methods_description": "Screw EEG (frontal and parietal, with an accelerometer) was recorded at about 24 hours per day, and high-density EEG (36 channels) at about two hours per session. Sleep restriction lasted 18 hours per day for five consecutive days. High-density EEG was downsampled from 1 kHz to 500 Hz and converted to EEGLAB format. Sleep stage rows were redistributed into ten-second epochs following the source tutorial.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "119eaafc48ebbd968b6d215f8f710d3dcfa89381df466a67e7ffc81bcdd78132"
+  "source_hash": "b69700f5a1270f406f1560d07670b3f155fe6055e59562995a912a1c09a05ec9"
 }
