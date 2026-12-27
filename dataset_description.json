@@ -22,11 +22,11 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41597-022-01354-x"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "GeneratedBy": [
     {
       "Name": "Manual",
-      "Description": "HD-EEG signals were down-sampled from 1 kHz (acquisition) to 500 Hz after recording by the source authors; EEGLAB/BIDS conversion by the source authors."
+      "Description": "Source authors converted recordings to EEGLAB and downsampled high-density EEG from 1 kHz to 500 Hz. BIDS curation standardized filenames and channel metadata and aligned sleep stages to ten-second epochs following the GIN tutorial."
     }
   ]
 }

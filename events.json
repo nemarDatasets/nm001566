@@ -1,11 +1,23 @@
 {
+  "Description": "Sleep stages scored in consecutive ten-second epochs. Header-only tables contain no stage labels.",
   "sample": {
-    "Description": "Sample index supplied in the GIN event table."
+    "Description": "Zero-based start sample at 500 Hz for the aligned epoch."
   },
   "type": {
-    "Description": "Source sleep stage label (WAKE, NREM or REM)."
+    "Description": "Sleep stage assigned by the source authors.",
+    "Levels": {
+      "WAKE": "Wakefulness",
+      "NREM": "Non-rapid eye movement sleep",
+      "REM": "Rapid eye movement sleep"
+    }
   },
   "value": {
     "Description": "Marker value from the source event table."
+  },
+  "source_onset": {
+    "Description": "Original GIN onset in seconds, preserved for comparison. Advances one second per ten-second epoch."
+  },
+  "source_sample": {
+    "Description": "Original GIN sample index, preserved for comparison. Advances 500 samples per ten-second epoch."
   }
 }

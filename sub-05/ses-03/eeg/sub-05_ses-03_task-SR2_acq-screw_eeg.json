@@ -4,7 +4,7 @@
   "InstitutionalDepartmentName": "Center for Neuroscience",
   "ECGChannelCount": 0,
   "EEGChannelCount": 2,
-  "EEGReference": "InterparietalBone",
+  "EEGReference": "Interparietal bone",
   "EMGChannelCount": 0,
   "EOGChannelCount": 0,
   "MiscChannelCount": 1,
@@ -17,5 +17,17 @@
   "TriggerChannelCount": 0,
   "RecordingDuration": 86399.998,
   "RecordingType": "continuous",
-  "SoftwareFilters": "n/a"
+  "SoftwareFilters": "n/a",
+  "Description": "Frontal and parietal screw EEG with accelerometry during sleep restriction in mice.",
+  "HardwareFilters": {
+    "Highpass": {
+      "CutoffFrequency": 0.3
+    },
+    "Lowpass": {
+      "CutoffFrequency": 100
+    },
+    "Notch": {
+      "Frequency": 60
+    }
+  }
 }

@@ -4,7 +4,7 @@
   "InstitutionalDepartmentName": "Center for Neuroscience",
   "ECGChannelCount": 0,
   "EEGChannelCount": 36,
-  "EEGReference": "OccipitalBone",
+  "EEGReference": "Occipital bone",
   "EMGChannelCount": 0,
   "EOGChannelCount": 0,
   "MiscChannelCount": 0,
@@ -17,5 +17,14 @@
   "TriggerChannelCount": 0,
   "RecordingDuration": 7200.0,
   "RecordingType": "continuous",
-  "SoftwareFilters": "n/a"
+  "SoftwareFilters": "n/a",
+  "Description": "High-density EEG downsampled from 1 kHz to 500 Hz during recovery in mice.",
+  "HardwareFilters": {
+    "Highpass": {
+      "CutoffFrequency": 0.1
+    },
+    "Lowpass": {
+      "CutoffFrequency": 100
+    }
+  }
 }

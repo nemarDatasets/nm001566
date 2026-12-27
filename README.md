@@ -20,7 +20,7 @@ The conversion includes all 81 screw and 75 high-density recording pairs in the 
 
 * `acq-screw` covers approximately 24 hours per day. All files contain frontal and parietal EEG (µV) and one accelerometer channel (G). The reference electrode was on the interparietal bone. Only 51 files also contain a fourth trigger channel. The other 30 have three channels. The channel tables follow the EEGLAB header counts. The accelerometer is classified as miscellaneous.
 * `acq-hdeeg` covers approximately two hours per session with 36 EEG channels (µV). The paper describes the second recovery day as missing. The deposited tree has three HD recordings for that day and nine for each other day. Across both acquisitions, the channel tables flag 546 channel rows as bad. The authors describe zero padding of bad signals.
-* The source event tables contain sleep labels in 52 screw sessions and only column headings in the other 29 and in all HD sessions. The original onset, duration, sample and stage fields are preserved. The rows describe 10-second stages but consecutive onsets can be one second apart. Check timing against the source before aligning stages to signals.
+* The source event tables contain sleep labels in 52 screw sessions and only column headings in the other 29 and in all HD sessions. Each scored recording has 8,640 stages lasting ten seconds each. The source onset and sample fields advance by only one second per row. The [GIN tutorial, section 3-4](https://gin.g-node.org/hiobeen/Mouse_EEG_ChronicSleepRestriction_Kim_et_al) distributes the stage rows evenly across the screw recording. Following that method, row zero starts at sample zero and each subsequent row starts 5,000 samples (10 seconds) later. The original timing columns are available as `source_onset` and `source_sample`. Stage order, durations and labels are unchanged. Use the BIDS event tables for this alignment. The embedded EEGLAB events retain the source timing.
 
 ## Directory layout
 
@@ -31,6 +31,7 @@ dataset_description.json
 participants.tsv
 participants.json
 events.json
+channels.json
 montage.csv
 sub-*/ses-*/eeg/
     *_eeg.set
