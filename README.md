@@ -48,7 +48,7 @@ derivatives/neuralreport/
 
 The NeuralReport in `derivatives/neuralreport/` covers the 18 baseline recordings from all nine mice. Each mouse contributes one screw and one high-density recording. The 234 recording-hours include overlapping streams. The other 138 recordings from sleep restriction and recovery were outside the QC sample. This report used the original baseline files and source event timing. Use the corrected BIDS tables for stage alignment.
 
-## Animal ethics
+## Ethics
 
 The data descriptor states, “All animal experimental procedures were approved by the Institutional Animal Care and Use Committee at Korea Institute of Science and Technology (AP-2014L7002).”
 

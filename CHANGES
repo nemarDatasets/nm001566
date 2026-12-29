@@ -1,4 +1,5 @@
 version	date	changes
+1.0.6	2026-12-29	Renamed the animal ethics section to Ethics in the README; the IACUC approval statement is unchanged.
 1.0.5	2026-12-27	Expanded baseline NeuralReport coverage to both acquisition types for all nine mice and documented the QC sample.
 1.0.4	2026-12-27	Aligned sleep stages to ten-second epochs using the GIN tutorial, retained source timing columns and documented acquisition filters and recording types.
 1.0.3	2026-12-26	Aligned title and creators with G-Node DOI 10.12751/g-node.mvi0dp and documented GIN 2.0.4. Standardized BIDS filenames, corrected channel counts and accelerometer units, described the source event timing and added baseline NeuralReport results.
