@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
-  "description": "This BIDS derivative contains 156 EEGLAB recordings from nine male mice, covering baseline, five days of chronic sleep restriction and three days of recovery. It includes continuous screw EEG with accelerometer data and two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. Sleep stage event tables are realigned to ten-second epochs, and a quality-control report covers the baseline recordings.",
-  "methods_description": "Screw EEG (frontal and parietal, with an accelerometer) was recorded at about 24 hours per day, and high-density EEG (36 channels) at about two hours per session. Sleep restriction lasted 18 hours per day for five consecutive days. High-density EEG was downsampled from 1 kHz to 500 Hz and converted to EEGLAB format. Sleep stage rows were redistributed into ten-second epochs following the source tutorial.",
+  "description": "This derivative dataset provides 156 EEGLAB recordings from nine male mice across baseline, five days of chronic sleep restriction, and three recovery days. It includes screw EEG with accelerometer data recorded about 24 hours per day, and two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. BIDS curation standardized filenames, channel metadata and event tables, and aligned sleep stage labels to ten-second epochs.",
+  "methods_description": "Nine 12-week-old male mice underwent surgery for screw and high-density EEG electrode implantation. Sleep was restricted for 18 hours per day for five consecutive days. Screw EEG was acquired at 500 Hz and high-density EEG was downsampled from 1 kHz to 500 Hz. Sleep stages were scored in ten-second epochs.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "chronic sleep restriction"
     },
     {
-      "term": "mouse"
+      "term": "mice"
     },
     {
       "term": "sleep stage scoring"
@@ -77,5 +77,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "b69700f5a1270f406f1560d07670b3f155fe6055e59562995a912a1c09a05ec9"
+  "source_hash": "8020c2c48dade006013e883cc02c3285b1a00b0bb0d4fa23cfd0c710d2164c6f"
 }
