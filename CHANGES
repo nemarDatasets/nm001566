@@ -1,4 +1,5 @@
 version	date	changes
+1.0.7	2026-12-31	Restored mode-120000 git-annex symlinks and uploaded all 237 missing .fdt/.set data files from GIN 2.0.4.
 1.0.6	2026-12-29	Renamed the animal ethics section to Ethics in the README; the IACUC approval statement is unchanged.
 1.0.5	2026-12-27	Expanded baseline NeuralReport coverage to both acquisition types for all nine mice and documented the QC sample.
 1.0.4	2026-12-27	Aligned sleep stages to ten-second epochs using the GIN tutorial, retained source timing columns and documented acquisition filters and recording types.
