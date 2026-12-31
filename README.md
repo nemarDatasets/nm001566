@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001566-blue)](https://doi.org/10.82901/nemar.nm001566)
+
 # Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice
 
 This derivative contains 156 EEGLAB recordings from nine male mice during baseline, chronic sleep restriction and recovery. The source authors downsampled high-density EEG from 1 kHz to 500 Hz. Screw EEG was acquired at 500 Hz. Both streams are stored at 500 Hz and overlap in time.
