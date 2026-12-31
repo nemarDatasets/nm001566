@@ -28,5 +28,6 @@
       "Name": "Manual",
       "Description": "Source authors converted recordings to EEGLAB and downsampled high-density EEG from 1 kHz to 500 Hz. BIDS curation standardized filenames and channel metadata and aligned sleep stages to ten-second epochs following the GIN tutorial."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001566"
 }
