@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
-  "description": "This derivative dataset provides 156 EEGLAB recordings from nine male mice across baseline, five days of chronic sleep restriction, and three recovery days. It includes screw EEG with accelerometer data recorded about 24 hours per day, and two-hour sessions of 36-channel high-density EEG, both stored at 500 Hz. BIDS curation standardized filenames, channel metadata and event tables, and aligned sleep stage labels to ten-second epochs.",
-  "methods_description": "Nine 12-week-old male mice underwent surgery for screw and high-density EEG electrode implantation. Sleep was restricted for 18 hours per day for five consecutive days. Screw EEG was acquired at 500 Hz and high-density EEG was downsampled from 1 kHz to 500 Hz. Sleep stages were scored in ten-second epochs.",
+  "description": "This dataset provides BIDS-curated EEGLAB recordings from nine male mice undergoing baseline, five days of chronic sleep restriction, and recovery. It includes approximately 24-hour screw EEG with accelerometer data and two-hour 36-channel high-density EEG sessions, both stored at 500 Hz, along with sleep stage annotations aligned to ten-second epochs. It is a derivative of the original G-Node deposit.",
+  "methods_description": "Nine male mice, 12 weeks old at surgery, were recorded at baseline, during sleep restriction (18 hours per day for five consecutive days) and during recovery. Screw EEG (frontal and parietal, with accelerometer) was acquired at 500 Hz, and high-density EEG (36 channels) was downsampled from 1 kHz to 500 Hz. Sleep stages were aligned to ten-second epochs across the screw recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "chronic sleep restriction"
     },
     {
-      "term": "mice"
+      "term": "mouse"
     },
     {
-      "term": "sleep stage scoring"
+      "term": "sleep staging"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "8020c2c48dade006013e883cc02c3285b1a00b0bb0d4fa23cfd0c710d2164c6f"
+  "source_hash": "c5fdb11850a6ab5fed172ed854985d82d2ba825d0c540410770aa3c38fe6fd04"
 }
