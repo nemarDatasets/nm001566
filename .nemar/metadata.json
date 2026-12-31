@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of high-density and screw EEG recordings under chronic sleep restriction in mice",
-  "description": "This dataset provides BIDS-curated EEGLAB recordings from nine male mice undergoing baseline, five days of chronic sleep restriction, and recovery. It includes approximately 24-hour screw EEG with accelerometer data and two-hour 36-channel high-density EEG sessions, both stored at 500 Hz, along with sleep stage annotations aligned to ten-second epochs. It is a derivative of the original G-Node deposit.",
-  "methods_description": "Nine male mice, 12 weeks old at surgery, were recorded at baseline, during sleep restriction (18 hours per day for five consecutive days) and during recovery. Screw EEG (frontal and parietal, with accelerometer) was acquired at 500 Hz, and high-density EEG (36 channels) was downsampled from 1 kHz to 500 Hz. Sleep stages were aligned to ten-second epochs across the screw recording.",
+  "description": "BIDS-curated derivative of a mouse EEG dataset recorded under chronic sleep restriction. It contains 156 EEGLAB recordings from nine male mice, combining screw EEG with accelerometer and 36-channel high-density EEG, across baseline, five days of sleep restriction and three recovery days. Sleep stage labels were realigned to ten-second epochs, and both signal streams are stored at 500 Hz.",
+  "methods_description": "Nine male mice (12 weeks old at surgery) underwent sleep restriction for 18 hours per day over five consecutive days. Screw EEG (frontal and parietal, with accelerometer) was recorded about 24 hours per day at 500 Hz, and high-density EEG (36 channels) was recorded about two hours per session and downsampled from 1 kHz to 500 Hz. Sleep stages were scored in ten-second epochs.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,7 +35,7 @@
       "term": "mouse"
     },
     {
-      "term": "sleep staging"
+      "term": "sleep stage scoring"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,7 @@
     "eeg"
   ],
   "sizes": [
-    "560 MB (76 files)"
+    "92.12 GB (313 files)"
   ],
   "formats": [
     ".csv",
@@ -77,5 +77,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "c5fdb11850a6ab5fed172ed854985d82d2ba825d0c540410770aa3c38fe6fd04"
+  "source_hash": "f1f7a3e6ec4d26e8ee3e1bf1d2f2edef2becf3ea5bddd9939d2c5d3afdf88fb2"
 }
